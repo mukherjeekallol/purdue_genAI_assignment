@@ -1,0 +1,9 @@
+gradio>=3.50.2
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+openai>=1.0.0
+python-dotenv>=1.0.0
+PyPDF2>=3.0.1
+chromadb>=0.4.3
+tiktoken>=0.5.1
